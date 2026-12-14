@@ -1,0 +1,16 @@
+# MATLAB otomatik yedek / gecici dosyalari
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+
+# Calisma sirasinda uretilen katlama dosyalari (AnaKod.m her calistiginda yeniden olusturur)
+Egitim_Katlamalari/
+Test_Katlamalari/
+*.mat
+
+# Isletim sistemi dosyalari
+Thumbs.db
+desktop.ini
+.DS_Store
