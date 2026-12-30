@@ -1,3 +1,9 @@
+<div align="center">
+
+<b>🇹🇷 Türkçe</b> | <a href="./README.en.md">🇬🇧 English</a>
+
+</div>
+
 # İstanbul Ev Fiyatları – Örüntü Tanıma ile Sınıflandırma (MATLAB)
 
 İstanbul'daki ilanların **metrekare** ve **oda sayısı** bilgisine bakarak bir evin
@@ -14,6 +20,8 @@ doğrulamalı bir örüntü tanıma uygulaması.
 | `Metrekare`  | Brüt alan (m²)        | Öznitelik |
 | `Oda_Sayisi` | Oda sayısı            | Öznitelik |
 
+> **Not:** Veri seti dosyası (`data/istanbul-ev-fiyatlari.csv`) bu depoda yer almaz. Kodu çalıştırmadan önce ilgili CSV dosyasını (`Fiyat`, `Metrekare`, `Oda_Sayisi` sütunlarıyla) `data/` klasörüne yerleştirin.
+
 Etiketleme: `Fiyat <= sınır` → Sınıf 1 (ucuz), `Fiyat > sınır` → Sınıf 2 (pahalı).
 Sınır varsayılan olarak **4.000.000 TL**'dir ve `AnaKod.m` içinden değiştirilebilir.
 
@@ -25,8 +33,9 @@ Sınır varsayılan olarak **4.000.000 TL**'dir ve `AnaKod.m` içinden değişti
 ## Çalıştırma
 
 1. Depoyu indirin / klonlayın.
-2. MATLAB'de proje klasörünü **Current Folder** yapın.
-3. `AnaKod.m` dosyasını açıp **Run** (F5).
+2. Veri seti dosyasını `data/istanbul-ev-fiyatlari.csv` konumuna yerleştirin.
+3. MATLAB'de proje klasörünü **Current Folder** yapın.
+4. `AnaKod.m` dosyasını açıp **Run** (F5).
 
 Sonuçlar **Command Window**'a yazdırılır. Klasör yolu otomatik bulunduğu için elle yol
 yazmanız gerekmez.
@@ -54,8 +63,10 @@ istanbul-ev-fiyat-siniflandirma/
 ├── BayesSiniflandirici.m       # Gauss varsayımlı Bayes karar kuralı
 ├── KarmasiklikMatrisi.m        # Tahminlerden karmaşıklık matrisi
 ├── PerformansDegerlendirme.m   # Accuracy, Recall, Specificity, Precision, F1 (+ makro/mikro/ağırlıklı)
+├── README.md
+├── README.en.md
 └── data/
-    └── istanbul-ev-fiyatlari.csv
+    └── istanbul-ev-fiyatlari.csv  # (depoda yer almaz)
 ```
 
 ```mermaid
